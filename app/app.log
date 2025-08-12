@@ -1,0 +1,59 @@
+2025/08/09 14:10:01 [POST] (\shorten) "Короткая ссылка создана"
+2025/08/09 14:10:06 [GET] (/{short_code}) "Пользователь успешно перенаправлен"
+2025/08/09 14:10:10 [GET] (/stats/{short_code}) "Статистика успешно отправлена"
+2025/08/09 14:10:13 [GET] (/{short_code}) "Пользователь успешно перенаправлен"
+2025/08/09 14:10:14 [GET] (/{short_code}) "Пользователь успешно перенаправлен"
+2025/08/09 14:10:15 [GET] (/{short_code}) "Пользователь успешно перенаправлен"
+2025/08/09 14:10:19 [GET] (/stats/{short_code}) "Статистика успешно отправлена"
+2025/08/09 14:10:47 [POST] (\shorten) "Короткая ссылка создана"
+2025/08/09 14:10:54 [GET] (/{short_code}) "Пользователь успешно перенаправлен"
+2025/08/09 14:11:06 [GET] (/{short_code}) "Пользователь успешно перенаправлен"
+2025/08/09 14:11:19 [POST] (/shorten) "В body запроса не было передана ссылка на ресурс или была передана неправильно"
+2025/08/09 14:11:19 http: panic serving [::1]:56423: [POST] (/shorten) "В body запроса не было передана ссылка на ресурс или была передана неправильно"
+goroutine 18 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1947 +0xbe
+panic({0x1178100?, 0xc0001861c0?})
+	C:/Program Files/Go/src/runtime/panic.go:792 +0x132
+log.Panic({0xc00019da98?, 0xa0?, 0xc000186190?})
+	C:/Program Files/Go/src/log/log.go:432 +0x5a
+app/log.Error(...)
+	C:/Users/PC/source/repos/go_project/MYbitly/app/log/log.go:22
+app/api.(*Server).PostShorten(0xc0000080a8, {0x1253740, 0xc0001b61c0}, 0xc00018e500)
+	C:/Users/PC/source/repos/go_project/MYbitly/app/api/api_routes.go:28 +0x271
+net/http.HandlerFunc.ServeHTTP(0x14576e0?, {0x1253740?, 0xc0001b61c0?}, 0x10c08d6?)
+	C:/Program Files/Go/src/net/http/server.go:2294 +0x29
+net/http.(*ServeMux).ServeHTTP(0xf2bbb9?, {0x1253740, 0xc0001b61c0}, 0xc00018e500)
+	C:/Program Files/Go/src/net/http/server.go:2822 +0x1c4
+net/http.serverHandler.ServeHTTP({0xc000182030?}, {0x1253740?, 0xc0001b61c0?}, 0x1?)
+	C:/Program Files/Go/src/net/http/server.go:3301 +0x8e
+net/http.(*conn).serve(0xc0000a4000, {0x1253a58, 0xc000029200})
+	C:/Program Files/Go/src/net/http/server.go:2102 +0x625
+created by net/http.(*Server).Serve in goroutine 1
+	C:/Program Files/Go/src/net/http/server.go:3454 +0x485
+2025/08/09 14:11:46 [POST] (\shorten) "Короткая ссылка создана"
+2025/08/09 14:11:51 [GET] (/{short_code}) "Пользователь успешно перенаправлен"
+2025/08/09 14:11:55 [GET] (/{short_code}) "Пользователь успешно перенаправлен"
+2025/08/09 14:31:53 [GET] (/{short_code}) "ссылка не найдена"
+2025/08/09 14:31:53 http: panic serving [::1]:58454: [GET] (/{short_code}) "ссылка не найдена"
+goroutine 35 [running]:
+net/http.(*conn).serve.func1()
+	C:/Program Files/Go/src/net/http/server.go:1947 +0xbe
+panic({0x728100?, 0xc0000943f0?})
+	C:/Program Files/Go/src/runtime/panic.go:792 +0x132
+log.Panic({0xc000195a88?, 0x38?, 0x78b2e0?})
+	C:/Program Files/Go/src/log/log.go:432 +0x5a
+app/log.Error(...)
+	C:/Users/PC/source/repos/go_project/MYbitly/app/log/log.go:22
+app/api.(*Server).GetShortCode(0xc00009e090, {0x803760, 0xc0001020e0}, 0xc0000fc280)
+	C:/Users/PC/source/repos/go_project/MYbitly/app/api/api_routes.go:67 +0x4e5
+net/http.HandlerFunc.ServeHTTP(0xa076e0?, {0x803760?, 0xc0001020e0?}, 0x670976?)
+	C:/Program Files/Go/src/net/http/server.go:2294 +0x29
+net/http.(*ServeMux).ServeHTTP(0x4dbbb9?, {0x803760, 0xc0001020e0}, 0xc0000fc280)
+	C:/Program Files/Go/src/net/http/server.go:2822 +0x1c4
+net/http.serverHandler.ServeHTTP({0xc00008b6b0?}, {0x803760?, 0xc0001020e0?}, 0x1?)
+	C:/Program Files/Go/src/net/http/server.go:3301 +0x8e
+net/http.(*conn).serve(0xc000188090, {0x803a78, 0xc00008b1d0})
+	C:/Program Files/Go/src/net/http/server.go:2102 +0x625
+created by net/http.(*Server).Serve in goroutine 1
+	C:/Program Files/Go/src/net/http/server.go:3454 +0x485
